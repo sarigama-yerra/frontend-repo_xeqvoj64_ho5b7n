@@ -3,9 +3,7 @@
 > vite
 
 
-  VITE v5.4.20  ready in 353 ms
+  VITE v5.4.20  ready in 305 ms
 
   ➜  Local:   http://localhost:3000/
-  ➜  Network: http://172.20.31.119:3000/
-5:43:26 PM [vite] ✨ new dependencies optimized: lucide-react
-5:43:26 PM [vite] ✨ optimized dependencies changed. reloading
+  ➜  Network: http://172.20.1.117:3000/
